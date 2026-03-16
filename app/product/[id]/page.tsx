@@ -8,6 +8,7 @@ import ProductSkeleton from "@/app/components/ui/skeletons";
 
 interface ProductPageProps {
   params: Promise<{ id: string }>;
+  
 }
 
 async function ProductContent({ params }: ProductPageProps) {
