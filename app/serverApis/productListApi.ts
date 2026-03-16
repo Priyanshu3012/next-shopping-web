@@ -1,6 +1,6 @@
 "use cache";
 import type { Product } from "../types/products";
-
+// using server component to fetch data from external api, so that we can cache the data and avoid CORS issues in client components
 export async function getProductListApi({
     searchQuery,
     category,
